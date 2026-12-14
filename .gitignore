@@ -1,0 +1,34 @@
+# 환자 데이터와 계산 결과물은 저장소에 두지 않습니다
+Data/
+Result/
+Result_py/
+*.xlsx
+*.xls
+*.csv
+*.mat
+*.dcm
+*.edf
+*.ebm
+*.ndf
+*.ndb
+*.nrrd
+*.nii
+*.nii.gz
+*.mrk.json
+*.h5
+
+# 문서·논문·발표자료
+*.pdf
+*.pptx
+*.docx
+*.hwp
+
+# 외부 코드와 모델 가중치
+third_party/
+models/
+*.pth
+*.zip
+
+# Python
+.venv/
+__pycache__/
